@@ -1,4 +1,4 @@
-package mocks;
+package mocks.auth;
 
 import java.util.concurrent.*;
 import java.util.logging.Logger;
